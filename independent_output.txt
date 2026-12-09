@@ -1,0 +1,7 @@
+95 full even/odd Fock-space comparisons plus 95 one-zero tests passed
+r=0.25 n=2: half-contrast hT/hbar 62.78, scramble range [62.78, 62.78]
+r=0.25 n=3: half-contrast hT/hbar 533.75, scramble range [533.26, 534.20]
+r=0.25 n=4: half-contrast hT/hbar 4817.74, scramble range [4808.12, 4826.69]
+r=0.50 n=2: half-contrast hT/hbar 16.90, scramble range [16.90, 16.90]
+r=0.50 n=3: half-contrast hT/hbar 72.27, scramble range [72.21, 72.32]
+r=0.50 n=4: half-contrast hT/hbar 325.16, scramble range [324.59, 325.75]

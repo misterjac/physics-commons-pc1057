@@ -1,0 +1,12 @@
+initial 0: mean conditional leakage 0.04265
+initial 1: mean conditional leakage 0.03385
+initial 0: f 106.75 MHz, envelope 26.24 ns, residual RMS 0.06607
+initial 1: f 107.09 MHz, envelope 26.10 ns, residual RMS 0.06464
+equal weight: f 106.92 MHz, envelope 26.16 ns, residual RMS 0.06154
+L1L2: 41 of 1681 gate pairs, rank 1, 101 delays
+R1R2: 41 of 1681 gate pairs, rank 1, 101 delays
+L1R2: 41 of 1681 gate pairs, rank 1, 101 delays
+L2R1: 41 of 1681 gate pairs, rank 1, 101 delays
+run 243: gate 1.0104 mV, central peaks -16.5, 21.0 uV, zero-bias conductance 0.0180 in units of 2e^2/h
+run 244: gate 1.0104 mV, central peaks -22.0, 2.0 uV, zero-bias conductance 0.0678 in units of 2e^2/h
+run 219: gate 1.0104 mV, central peaks -3.0, 7.5 uV, zero-bias conductance 0.0341 in units of 2e^2/h

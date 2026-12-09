@@ -1,0 +1,2 @@
+144 rational inhomogeneous chains of lengths 2 through 9 verified
+32 rational four-setting contrasts verified for both parity sectors

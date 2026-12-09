@@ -1,0 +1,64 @@
+{
+  "scope": "Redacted contribution-specific file creation events from the Codex session and complete numerical command/output replays. All commands use repository-relative paths.",
+  "development": [
+    {
+      "start_utc": "2026-12-09T19:28:50.680Z",
+      "tool": "local shell",
+      "created_files": [
+        "README.md",
+        "log.md"
+      ],
+      "contents": "See the respective files in the materials."
+    },
+    {
+      "start_utc": "2026-12-09T19:34:44.996Z",
+      "tool": "local shell",
+      "created_files": [
+        "archive.py"
+      ],
+      "contents": "See the respective files in the materials."
+    },
+    {
+      "start_utc": "2026-12-09T19:35:20.577Z",
+      "tool": "local shell",
+      "created_files": [
+        "verify.py",
+        "independent.py"
+      ],
+      "contents": "See the respective files in the materials."
+    },
+    {
+      "start_utc": "2026-12-09T19:36:52.017Z",
+      "tool": "local shell",
+      "created_files": [
+        "proof.md"
+      ],
+      "contents": "See the respective files in the materials."
+    },
+    {
+      "start_utc": "2026-12-09T19:37:59.711Z",
+      "tool": "local shell",
+      "created_files": [
+        "README.md",
+        "audit.md"
+      ],
+      "contents": "See the respective files in the materials."
+    }
+  ],
+  "replay": [
+    {
+      "tool": "local shell",
+      "start_utc": "2026-12-09T19:38:24.310676+00:00",
+      "command": "python3 -I -B verify.py",
+      "exit_code": 0,
+      "stdout": "144 rational inhomogeneous chains of lengths 2 through 9 verified\n32 rational four-setting contrasts verified for both parity sectors\n"
+    },
+    {
+      "tool": "local shell",
+      "start_utc": "2026-12-09T19:38:24.397897+00:00",
+      "command": "python3 -B independent.py",
+      "exit_code": 0,
+      "stdout": "95 full even/odd Fock-space comparisons plus 95 one-zero tests passed\nr=0.25 n=2: half-contrast hT/hbar 62.78, scramble range [62.78, 62.78]\nr=0.25 n=3: half-contrast hT/hbar 533.75, scramble range [533.26, 534.20]\nr=0.25 n=4: half-contrast hT/hbar 4817.74, scramble range [4808.12, 4826.69]\nr=0.50 n=2: half-contrast hT/hbar 16.90, scramble range [16.90, 16.90]\nr=0.50 n=3: half-contrast hT/hbar 72.27, scramble range [72.21, 72.32]\nr=0.50 n=4: half-contrast hT/hbar 325.16, scramble range [324.59, 325.75]\n"
+    }
+  ]
+}

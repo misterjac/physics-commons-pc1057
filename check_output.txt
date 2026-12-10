@@ -1,2 +1,2 @@
-144 rational inhomogeneous chains of lengths 2 through 9 verified
+144 rational inhomogeneous chains verified, including both Juhasz sums and their product bounds
 32 rational four-setting contrasts verified for both parity sectors

@@ -18,6 +18,12 @@ def verify_chain(mu, h):
         assert value == int(i == j)
         if i <= j:
             assert abs(p*inverse[i][j]) <= r**(i+n-1-j)
+    # Juhász Eq. (15), evaluated from the site fields and bonds themselves.
+    tau = [sum(prod((h[k]/mu[k])**2 for k in range(i,j))/mu[j]**2
+               for j in range(start,n) for i in range(j+1)) for start in (0,n-1)]
+    assert tau[0] == sum(x*x for row in inverse for x in row)
+    assert tau[1] == sum(row[-1]**2 for row in inverse)
+    assert 1/p**2 <= tau[1] <= tau[0] <= 1/(p*(1-r*r))**2
     assert abs(inverse[0][-1])*p == 1
     assert sum((p*x)**2 for row in inverse for x in row) <= 1 / (1-r*r)**2
 
@@ -30,7 +36,7 @@ for n in range(2, 10):
         mu = [Q(rng.choice([-1, 1]) * rng.randint(1, 8), 4) for _ in range(n)]
         verify_chain(mu, h)
         count += 1
-print(f'{count} rational inhomogeneous chains of lengths 2 through 9 verified')
+print(f'{count} rational inhomogeneous chains verified, including both Juhasz sums and their product bounds')
 
 for a, b, delta, transverse, parity in product([Q(-2, 7), Q(3, 5)], [Q(-5, 8), Q(1, 3)],
                                                 [Q(0), Q(7, 9)], [Q(0), Q(9, 4)], [-1, 1]):

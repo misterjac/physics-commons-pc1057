@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-13",
+  "kind": "Reproducibility runs for the second review. Commands with portable data paths and actual standard output.",
+  "python": "3.12.13",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "runs": [
+    {
+      "command": "python3 -B verify.py",
+      "exit_code": 0,
+      "output": "check_output.txt",
+      "stdout": "144 rational inhomogeneous chains verified, including both Juhasz sums and their product bounds\n32 rational four-setting contrasts verified for both parity sectors\n",
+      "sha256": "d37cc5cb809198942c08d40917960a49ca755fd35a19f6153a8160ad9ed997e7"
+    },
+    {
+      "command": "python3 -B coupled.py",
+      "exit_code": 0,
+      "output": "coupled_output.txt",
+      "stdout": "320 occupation-block checks, lengths 2-4, both parities, signed onsite and unequal links.\nMaximum squared-gap discrepancy vs full Majorana identity: 2.678e-15.\nFixed-parity absolute and two-parity relative bounds passed.\ntau=0.000 inner target=1.475151241e-04 C+=1.475151241e-04 C-=-1.475151241e-04 paired=1.475151241e-04 projected_C+=1.475151241e-04 projection_error_bound=0.000000000e+00\nPaired relative error bound: 0.000000000e+00\ntau=0.000 outer target=1.475151241e-04 C+=1.475151241e-04 C-=-1.475151241e-04 paired=1.475151241e-04 projected_C+=1.475151241e-04 projection_error_bound=0.000000000e+00\ntau=0.002 inner target=1.475151241e-04 C+=1.475140279e-04 C-=-1.475161694e-04 paired=1.475150987e-04 projected_C+=1.475151241e-04 projection_error_bound=1.406146316e-07\nPaired relative error bound: 7.729472599e-06\ntau=0.002 outer target=1.475151241e-04 C+=1.471463116e-04 C-=-1.471463116e-04 paired=1.471463116e-04 projected_C+=1.471474078e-04 projection_error_bound=1.406146316e-07\ntau=0.040 inner target=1.475151241e-04 C+=1.470825286e-04 C-=-1.479267584e-04 paired=1.475046435e-04 projected_C+=1.475151241e-04 projection_error_bound=2.852821973e-04\nPaired relative error bound: 3.477838967e-03\ntau=0.040 outer target=1.475151241e-04 C+=9.324138683e-18 C-=-9.324138683e-18 paired=9.324138683e-18 projected_C+=4.285939071e-07 projection_error_bound=2.852821973e-04\ntau=0.060 inner target=1.475151241e-04 C+=1.465585302e-04 C-=-1.484229587e-04 paired=1.474907444e-04 projected_C+=1.475151241e-04 projection_error_bound=9.999171728e-04\nPaired relative error bound: 1.881952993e-02\ntau=0.060 outer target=1.475151241e-04 C+=-1.843660220e-04 C-=1.843660220e-04 paired=-1.843660220e-04 projected_C+=-1.834295689e-04 projection_error_bound=9.999171728e-04\n",
+      "sha256": "036f73d1101382afadf127a5eeea5bf59944d2b560dba5b0734b782b3faf3fc8"
+    },
+    {
+      "command": "python3 -B independent.py",
+      "exit_code": 0,
+      "output": "independent_output.txt",
+      "stdout": "95 full even/odd Fock-space comparisons plus 95 one-zero tests passed\nr=0.25 n=2: half-contrast hT/hbar 62.78, scramble range [62.78, 62.78]\nr=0.25 n=3: half-contrast hT/hbar 533.75, scramble range [533.26, 534.20]\nr=0.25 n=4: half-contrast hT/hbar 4817.74, scramble range [4808.12, 4826.69]\nr=0.50 n=2: half-contrast hT/hbar 16.90, scramble range [16.90, 16.90]\nr=0.50 n=3: half-contrast hT/hbar 72.27, scramble range [72.21, 72.32]\nr=0.50 n=4: half-contrast hT/hbar 325.16, scramble range [324.59, 325.75]\n",
+      "sha256": "f45f282eff3ddf67bb5e440b2c382d78f1e42af60928c1c43df09b582243cb0e"
+    },
+    {
+      "command": "python3 -B archive.py datasets_figures.zip Kitaev3.zip",
+      "exit_code": 0,
+      "output": "archive_output.txt",
+      "stdout": "initial 0: mean conditional leakage 0.04265\ninitial 1: mean conditional leakage 0.03385\ninitial 0: f 106.75 MHz, envelope 26.24 ns, residual RMS 0.06607\ninitial 1: f 107.09 MHz, envelope 26.10 ns, residual RMS 0.06464\nequal weight: f 106.92 MHz, envelope 26.16 ns, residual RMS 0.06154\nL1L2: 41 of 1681 gate pairs, rank 1, 101 delays\nR1R2: 41 of 1681 gate pairs, rank 1, 101 delays\nL1R2: 41 of 1681 gate pairs, rank 1, 101 delays\nL2R1: 41 of 1681 gate pairs, rank 1, 101 delays\nrun 243: gate 1.0104 mV, central peaks -16.5, 21.0 uV, zero-bias conductance 0.0180 in units of 2e^2/h\nrun 244: gate 1.0104 mV, central peaks -22.0, 2.0 uV, zero-bias conductance 0.0678 in units of 2e^2/h\nrun 219: gate 1.0104 mV, central peaks -3.0, 7.5 uV, zero-bias conductance 0.0341 in units of 2e^2/h\n",
+      "sha256": "e5d9b151b039a2057fab3de338c367539677d131f7f9d23d2f258c0ee583229d"
+    }
+  ],
+  "h5py": "3.16.0"
+}

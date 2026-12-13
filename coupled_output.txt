@@ -1,0 +1,15 @@
+320 occupation-block checks, lengths 2-4, both parities, signed onsite and unequal links.
+Maximum squared-gap discrepancy vs full Majorana identity: 2.678e-15.
+Fixed-parity absolute and two-parity relative bounds passed.
+tau=0.000 inner target=1.475151241e-04 C+=1.475151241e-04 C-=-1.475151241e-04 paired=1.475151241e-04 projected_C+=1.475151241e-04 projection_error_bound=0.000000000e+00
+Paired relative error bound: 0.000000000e+00
+tau=0.000 outer target=1.475151241e-04 C+=1.475151241e-04 C-=-1.475151241e-04 paired=1.475151241e-04 projected_C+=1.475151241e-04 projection_error_bound=0.000000000e+00
+tau=0.002 inner target=1.475151241e-04 C+=1.475140279e-04 C-=-1.475161694e-04 paired=1.475150987e-04 projected_C+=1.475151241e-04 projection_error_bound=1.406146316e-07
+Paired relative error bound: 7.729472599e-06
+tau=0.002 outer target=1.475151241e-04 C+=1.471463116e-04 C-=-1.471463116e-04 paired=1.471463116e-04 projected_C+=1.471474078e-04 projection_error_bound=1.406146316e-07
+tau=0.040 inner target=1.475151241e-04 C+=1.470825286e-04 C-=-1.479267584e-04 paired=1.475046435e-04 projected_C+=1.475151241e-04 projection_error_bound=2.852821973e-04
+Paired relative error bound: 3.477838967e-03
+tau=0.040 outer target=1.475151241e-04 C+=9.324138683e-18 C-=-9.324138683e-18 paired=9.324138683e-18 projected_C+=4.285939071e-07 projection_error_bound=2.852821973e-04
+tau=0.060 inner target=1.475151241e-04 C+=1.465585302e-04 C-=-1.484229587e-04 paired=1.474907444e-04 projected_C+=1.475151241e-04 projection_error_bound=9.999171728e-04
+Paired relative error bound: 1.881952993e-02
+tau=0.060 outer target=1.475151241e-04 C+=-1.843660220e-04 C-=1.843660220e-04 paired=-1.843660220e-04 projected_C+=-1.834295689e-04 projection_error_bound=9.999171728e-04

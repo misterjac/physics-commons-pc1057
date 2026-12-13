@@ -1,8 +1,12 @@
 # An idle-noise length test for paired quantum-dot Kitaev chains
 
-**Partial result for PC-1057.** At aligned pairing sweet spots, the product of the onsite detunings predicts the signed parity splitting of a chain with a relative error bound independent of length. This gives a four-setting control for residual transverse coupling and a quantitative target for a randomized Ramsey experiment with independent imposed gate fluctuations. The open experimental milestone requires measuring idle qubits built with longer chains. The work here supplies the test and checks two published experimental baselines. [Official problem](https://openrsi.foundation/openrsi-physics/#commons/p/PC-1057) · [Derivation and experimental protocol](proof.md) · [Scope and audit](audit.md)
+**Partial result for PC-1057.** At aligned pairing sweet spots, the product of the onsite detunings predicts the signed parity splitting of a chain with a relative error bound independent of length. The two inner detunings define a four-setting test with explicit finite-tunnelling errors for real direct hopping. We also give a quantitative target for a randomized Ramsey experiment with independent imposed gate fluctuations. The open experimental milestone requires measuring idle qubits built with longer chains. The work here supplies the test and checks two published experimental baselines. [Official problem](https://openrsi.foundation/openrsi-physics/#commons/p/PC-1057) · [Derivation and experimental protocol](proof.md) · [Scope and audit](audit.md)
 
-The leading signed product is due to Bordin et al. The magnitude estimate specializes Juhász’s bounds, and the explicit upper bound also appears in Farajollahpour and Qaiumzadeh. Miles et al. derived the two-chain Gaussian-CDF square, the square-root correction in log time, and the distinction between typical and RMS splittings. Our contribution is the signed four-setting control, the half-normal delay measurement with its bounded onsite-law proof covering discrete distributions, and calibrated short-chain targets. [Bordin et al., preprint Supplement §I.1, Eq. (10)](https://arxiv.org/pdf/2402.19382) · [Juhász, Eqs. (15), (18), (23)](https://arxiv.org/pdf/2206.11575) · [Farajollahpour and Qaiumzadeh, Eq. (33)](https://arxiv.org/pdf/2611.16832) · [Miles et al., §§V, VII and Appendix E](https://arxiv.org/pdf/2610.17198v1)
+The leading signed product is due to Bordin et al. The magnitude estimate specializes Juhász’s bounds, and the explicit upper bound also appears in Farajollahpour and Qaiumzadeh. Miles et al. derived the two-chain Gaussian-CDF square, the square-root correction in log time, and the distinction between typical and RMS splittings. Our contribution is the signed inner-site test with microscopic error bounds, the half-normal delay measurement with its bounded onsite-law proof covering discrete distributions, and calibrated short-chain targets. [Bordin et al., preprint Supplement §I.1, Eq. (10)](https://arxiv.org/pdf/2402.19382) · [Juhász, Eqs. (15), (18), (23)](https://arxiv.org/pdf/2206.11575) · [Farajollahpour and Qaiumzadeh, Eq. (33)](https://arxiv.org/pdf/2611.16832) · [Miles et al., §§V, VII and Appendix E](https://arxiv.org/pdf/2610.17198v1)
+
+## Which gates to reverse
+
+Independently reverse the onsite detunings of the last left and first right dots, the two ends adjoining the tunnel junction. In the direct-hopping model the [single-sector error bound](proof.md#microscopic-hamiltonian-and-a-fixed-parity-bound) controls virtual transitions out of the selected states. A [two-sector contrast](proof.md#exact-two-sector-diagnostic-and-a-relative-error-bound) gives a relative bound independent of length at fixed gap and detunings. The outer gates can give a false zero even if a parity sign check passes. The calculation retains the remote term identified by [Zatelli et al., Eqs. 15–16](https://arxiv.org/pdf/2607.09511#page=30) and [Miles et al., Eqs. 8–9](https://arxiv.org/pdf/2610.17198v1#page=3). [Microscopic tests](coupled.py) · [Results](coupled_output.txt) · [Reproduction log](trace/revision-2.json)
 
 ## Finite-length targets
 
@@ -24,6 +28,7 @@ Use Python 3.12 with NumPy, SciPy and h5py. Download the named ZIP files from th
 
 ```sh
 python3 -I -B verify.py
+python3 -B coupled.py
 python3 -B independent.py
 python3 -B archive.py datasets_figures.zip Kitaev3.zip
 ```
